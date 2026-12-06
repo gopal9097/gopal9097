@@ -105,11 +105,8 @@
 ### 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=gopal9097&bg_color=00000000&color=2ea043&line=2ea043&point=1f2328&area=true&hide_border=true" alt="Activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gopal9097&bg_color=00000000&color=2ea043&line=2ea043&point=1f2328&area=true&hide_border=true" alt="Activity graph" />
 </p>
-
----
-
 ## 🤝 Let's Build Something
 
 <p align="center">
