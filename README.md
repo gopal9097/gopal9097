@@ -26,7 +26,7 @@
 
 ---
 
-## 👋 About Me
+<h2>👋 About Me</h2>
 
 <p align="center">
   I'm a developer who loves turning ideas into working products.<br>
@@ -48,7 +48,7 @@
   <img src="https://img.shields.io/badge/Fun_fact-If_it_can_be_coded%2C_I'll_try_to_build_it-cf222e?style=for-the-badge&logo=lightning&logoColor=white" alt="Fun fact" />
 </p>
 
-### 🤖 AI Toolkit
+<h3>🤖 AI Toolkit</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
@@ -62,7 +62,7 @@
 
 ---
 
-## 🛠️ Tech Stack
+<h2>🛠️ Tech Stack</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,html,css,tailwind,mysql,sqlite,git,github,vercel&perline=10" alt="Tech stack icons" />
@@ -90,8 +90,7 @@
 
 ---
 
-
-## 📊 GitHub Stats
+<h2>📊 GitHub Stats</h2>
 
 <p align="center">
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=gopal9097&show_icons=true&theme=default&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=00000000&count_private=true" alt="GitHub stats" />
@@ -102,30 +101,75 @@
   <img src="https://streak-stats.demolab.com?user=gopal9097&hide_border=true&background=00000000&ring=2ea043&fire=2ea043&currStreakLabel=2ea043" alt="Streak stats" />
 </p>
 
-### 📈 Contribution Graph
+<h3>📈 Contribution Graph</h3>
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=gopal9097&bg_color=00000000&color=2ea043&line=2ea043&point=1f2328&area=true&hide_border=true" alt="Activity graph" />
 </p>
-## 🤝 Let's Build Something
+
+<!-- ============ LET'S BUILD SOMETHING ============ -->
+
+<br>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2f81f7,100:2ea043&height=3&section=header" width="100%" alt="divider" />
+</p>
+
+<h2 align="center">🤝 Let's Build Something Together</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2EA043&center=true&vCenter=true&width=650&height=40&lines=Have+an+idea%3F+Let's+turn+it+into+a+product+%F0%9F%9A%80;Need+a+web+app%3F+Let's+build+it+%F0%9F%8C%90;Want+to+collaborate%3F+Let's+talk+code+%F0%9F%92%BB" alt="Let's build typing text" />
+</p>
 
 <p align="center">
   Have an idea, a project, or just want to talk code?<br>
   <b>I'd love to hear from you.</b>
 </p>
 
+<h3 align="center">💡 What we can build</h3>
+
 <p align="center">
-  <a href="https://linkedin.com/in/gopal-kumar-singh-234a21277"><img src="https://img.shields.io/badge/Message%20me%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message on LinkedIn" /></a>
-  <a href="https://youtube.com/@notfoundgopal"><img src="https://img.shields.io/badge/Watch%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" /></a>
+  <img src="https://img.shields.io/badge/Full--Stack-Web_Apps-2ea043?style=for-the-badge&logo=html5&logoColor=white" alt="Full-stack web apps" />
+  <img src="https://img.shields.io/badge/Responsive-UI_Design-2f81f7?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Responsive UI" />
+  <img src="https://img.shields.io/badge/Python-Projects-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python projects" />
+  <img src="https://img.shields.io/badge/Open_Source-Collabs-8957e5?style=for-the-badge&logo=github&logoColor=white" alt="Open source collabs" />
 </p>
 
-### 🐍 Snake Eating My Contributions
+<h3 align="center">📬 Find me here</h3>
+
+<p align="center">
+  <a href="https://linkedin.com/in/gopal-kumar-singh-234a21277">
+    <img src="https://img.shields.io/badge/Message_me_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message on LinkedIn" />
+  </a>
+  <a href="https://youtube.com/@notfoundgopal">
+    <img src="https://img.shields.io/badge/Watch_me_on-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube" />
+  </a>
+  <a href="https://instagram.com/notfoundgopal">
+    <img src="https://img.shields.io/badge/Follow_me_on-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Follow on Instagram" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/gopal9097/gopal9097/issues/new">
+    <img src="https://img.shields.io/badge/Open_an_Issue-Say_hello_👋-2ea043?style=for-the-badge&logo=github&logoColor=white" alt="Say hello via GitHub issue" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2ea043,100:2f81f7&height=3&section=header" width="100%" alt="divider" />
+</p>
+
+<br>
+
+<!-- ============ END ============ -->
+
+<h3>🐍 Snake Eating My Contributions</h3>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/gopal9097/gopal9097/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
 
-### 💭 Dev Quote
+<h3>💭 Dev Quote</h3>
 
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=default" alt="Dev quote" />
