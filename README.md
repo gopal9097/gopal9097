@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gopal-kumar-singh-234a21277"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/gopal9097"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://instagram.com/notfoundgopal"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://youtube.com/@notfoundgopal"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </p>
@@ -138,7 +138,7 @@
 <h3 align="center">📬 Find me here</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/gopal-kumar-singh-234a21277">
+  <a href="https://www.linkedin.com/in/gopal9097">
     <img src="https://img.shields.io/badge/Message_me_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message on LinkedIn" />
   </a>
   <a href="https://youtube.com/@notfoundgopal">
